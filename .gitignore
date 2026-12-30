@@ -1,0 +1,21 @@
+# Dataset (> 100 MB - excede o limite do GitHub; o notebook carrega diretamente pela URL oficial)
+creditcard.csv
+*.csv
+
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Cache Python e Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+
+# Artefatos locais e sistema operacional
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
